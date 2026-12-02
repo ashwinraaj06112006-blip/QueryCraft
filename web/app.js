@@ -2,12 +2,11 @@ const query = document.querySelector('#query');
 const statusBox = document.querySelector('#status');
 const workbench = document.querySelector('#workbench');
 let uploadedSchema = null;
-
 function showStatus(message, type) {
   statusBox.textContent = message;
   statusBox.className = `status ${type}`;
 }
-
+=>ashwin
 function renderTable(columns, rows) {
   const container = document.querySelector('#table');
   if (!rows.length) { container.textContent = 'The query completed successfully, but returned no rows.'; return; }
