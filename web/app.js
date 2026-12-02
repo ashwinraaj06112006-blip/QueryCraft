@@ -7,6 +7,7 @@ function showStatus(message, type) {
   statusBox.className = `status ${type}`;
 }
 =>ashwin
+=>siddharth
 function renderTable(columns, rows) {
   const container = document.querySelector('#table');
   if (!rows.length) { container.textContent = 'The query completed successfully, but returned no rows.'; return; }
