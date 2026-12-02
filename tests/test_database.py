@@ -2,7 +2,7 @@ import unittest
 
 from src.database import execute_generated_sql
 
-
+#otteri nari
 class DatabaseTests(unittest.TestCase):
     def test_executes_generated_select(self):
         columns, rows = execute_generated_sql("SELECT name FROM students WHERE cgpa > 8;")
